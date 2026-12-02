@@ -1,0 +1,34 @@
+{
+"cities": [
+{
+"name": "QuranStream 24/7",
+"url": "https://raw.githubusercontent.com/naimkapadia/QuranRadio/main/QuranStream.json"
+},
+  {
+"name": "QuranNextGen",
+"url": "https://raw.githubusercontent.com/naimkapadia/QuranNextGen/refs/heads/main/QuranNextGen.json"
+},
+
+    {
+"name": "QuranEssentials",
+"url": "https://raw.githubusercontent.com/naimkapadia/QuranEssentials/refs/heads/main/EssentialIndex.json"
+},
+    {
+"name": "QuranTarteel",
+"url": "https://raw.githubusercontent.com/naimkapadia/QuranTarteel/refs/heads/main/QuranTarteel.json"
+}, 
+   {
+"name": "QuranMaqamat",
+"url": "https://raw.githubusercontent.com/naimkapadia/QuranMaqamat/refs/heads/main/quranmaqamat.json"
+},  
+   {
+"name": "QuranKids",
+"url": "https://raw.githubusercontent.com/naimkapadia/QuranKids/refs/heads/main/qurankids.json"
+}, 
+   {
+"name": "QuranQiraat",
+"url": "https://raw.githubusercontent.com/naimkapadia/QuranQiraat/refs/heads/main/QiraatIndex.json"
+}
+  
+]
+}
